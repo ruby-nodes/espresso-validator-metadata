@@ -1,8 +1,8 @@
 {
-  "pub_key": "BLS_VER_KEY~tETxAXk6H0FpgIoduLKjiZmaOOWhGj7Eb4xiYSaYZBOJWsaNhDCeNf6By6vxSMYXuT-Otc4jgBg_kaWrabGUG6FEdomQY52dchYhnLTH9SwCwLVo3m2NNh3r7sSFAR0UuXCDKMk5Q2cocEjMnVjF5YtUhATKmBQmoZc8D7yzV6j4"
+  "pub_key": "BLS_VER_KEY~tETxAXk6H0FpgIoduLKjiZmaOOWhGj7Eb4xiYSaYZBOJWsaNhDCeNf6By6vxSMYXuT-Otc4jgBg_kaWrabGUG6FEdomQY52dchYhnLTH9SwCwLVo3m2NNh3r7sSFAR0UuXCDKMk5Q2cocEjMnVjF5YtUhATKmBQmoZc8D7yzV6j4",
   "name": "Ruby Nodes",
-  "description": "Carved in the depths of bear market, Ruby Nodes is one of the most solid and experienced infrastructure providers that you can find in the space. We operate our own hardware on multiple continents while running over 30 various blockchains at the moment. Our skills range from running validators up to the L2 sequencers, RPCs, bootnodes or bridge relayers."
-  "company_name": "Ruby Nodes"
+  "description": "Carved in the depths of bear market, Ruby Nodes is one of the most solid and experienced infrastructure providers that you can find in the space. We operate our own hardware on multiple continents while running over 30 various blockchains at the moment. Our skills range from running validators up to the L2 sequencers, RPCs, bootnodes or bridge relayers.",
+  "company_name": "Ruby Nodes",
   "company_website": "https://rubynodes.io/",
   "client_version": "v1.0.1",
   "icon": {
