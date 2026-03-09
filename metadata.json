@@ -6,7 +6,7 @@
   "company_website": "https://rubynodes.io/",
   "client_version": "v1.0.1",
   "icon": {
-    "14x14": { "@1x": "https://example.com/icon-14.png", "@2x": "...", "@3x": "..." },
-    "24x24": { "@1x": "https://example.com/icon-24.png", "@2x": "...", "@3x": "..." }
+    "14x14": { "@1x": "https://raw.githubusercontent.com/ruby-nodes/espresso-validator-metadata/refs/heads/main/icons/icon-14.png"},
+    "24x24": { "@1x": "https://raw.githubusercontent.com/ruby-nodes/espresso-validator-metadata/refs/heads/main/icons/icon-24.png"}
   }
 }
